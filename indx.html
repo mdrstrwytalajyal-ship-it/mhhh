@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مبارك يا أبو محمد | هدية خاصة</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700;900&display=swap');
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: linear-gradient(135deg, #fefefe 0%, #fff0f5 50%, #e6f2ff 100%);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+            overflow-x: hidden;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05), 0 5px 15px rgba(255, 182, 193, 0.2);
+            text-align: center;
+            max-width: 600px;
+            width: 100%;
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            position: relative;
+        }
+
+        .decor {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.3;
+        }
+        .decor-1 { top: 15px; left: 20px; animation: float 4s ease-in-out infinite; }
+        .decor-2 { bottom: 15px; right: 20px; animation: float 5s ease-in-out infinite 1s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            color: #4a4a4a;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            font-weight: 900;
+        }
+
+        .subtitle {
+            color: #888;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        .congrats-card {
+            background: linear-gradient(135deg, #fff6f9 0%, #f0f7ff 100%);
+            padding: 20px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            border-right: 5px solid #ffb6c1;
+            border-left: 5px solid #9bc5ff;
+        }
+
+        .congrats-card p {
+            margin: 5px 0;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .game-box {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: inset 0 2px 8px rgba(0,0,0,0.02);
+        }
+
+        h3 {
+            color: #5b626a;
+            margin-top: 0;
+            font-size: 1.3rem;
+        }
+
+        .input-group {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        input {
+            flex: 1;
+            padding: 12px 15px;
+            border: 2px solid #e1e8ed;
+            border-radius: 12px;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1rem;
+            text-align: center;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        input:focus {
+            border-color: #ffb6c1;
+            box-shadow: 0 0 8px rgba(255, 182, 193, 0.4);
+        }
+
+        button {
+            background: linear-gradient(135deg, #ffb6c1 0%, #9bc5ff 100%);
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 12px;
+            cursor: pointer;
+            font-family: 'Tajawal', sans-serif;
+            width: 100%;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 5px 15px rgba(155, 197, 255, 0.4);
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(155, 197, 255, 0.6);
+        }
+
+        button:active {
+            transform: translateY(1px);
+        }
+
+        .loading {
+            display: none;
+            margin: 20px 0;
+            color: #777;
+            font-size: 1rem;
+        }
+
+        .loading span {
+            display: inline-block;
+            animation: pulse 1s infinite alternate;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0.3; }
+            100% { opacity: 1; }
+        }
+
+        .result-container {
+            display: none;
+            margin-top: 25px;
+            padding: 20px;
+            border-radius: 14px;
+            background: #fdfdfd;
+            border: 1px dashed #9bc5ff;
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .name-badge {
+            background: linear-gradient(45deg, #ffb6c1, #9bc5ff);
+            color: white;
+            padding: 4px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .baby-name {
+            font-size: 2.5rem;
+            color: #ff69b4;
+            font-weight: 900;
+            margin: 10px 0;
+        }
+
+        .explanation {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            background: #f9fbfd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 10px;
+            text-align: justify;
+        }
+
+        footer {
+            margin-top: 25px;
+            font-size: 0.8rem;
+            color: #bbb;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="decor decor-1">🍼</div>
+    <div class="decor decor-2">🎈</div>
+
+    <h1>مبارك يا أبا محمد! ✨</h1>
+    <div class="subtitle">بمناسبة أنك ستصبح أباً عن قريب، جعلها الله من مواليد السعادة</div>
+
+    <div class="congrats-card">
+        <p><strong>أخي وصديقي الغالي محمد،</strong></p>
+        <p>ألف مبروك ترقب المولد الجديد، نسأل الله أن يقرّ عينك وعين زوجتك بصلاحها وبرّها، وأن تنبت نباتاً حسناً وتكون من السعداء في الدنيا والآخرة.</p>
+    </div>
+
+    <div class="game-box">
+        <h3>مستشار الأسماء المبتكر 🧠✨</h3>
+        <p style="font-size: 0.85rem; color: #777; margin-bottom: 15px;">اكتب اسمك واسم زوجتك لدمج الحروف وتوليد اسم متناسق لابنتكم القادمة</p>
+        
+        <div class="input-group">
+            <input type="text" id="fatherName" value="محمد" placeholder="اسم الأب">
+            <input type="text" id="motherName" placeholder="اسم الأم">
+        </div>
+        
+        <button onclick="generateBabyName()">توليد اسم البنت</button>
+
+        <!-- جاري التحميل -->
+        <div class="loading" id="loadingSection">
+            <span>🧠 جاري تحليل الأحرف وتحديث خوارزميات الدمج...</span>
+        </div>
+
+        <!-- النتيجة -->
+        <div class="result-container" id="resultSection">
+            <div class="name-badge" id="badgeText">الاسم المقترح للمولودة</div>
+            <div class="baby-name" id="generatedName">اسم المولودة</div>
+            <div class="explanation" id="nameExplanation">
+                الشرح سيظهر هنا...
+            </div>
+        </div>
+    </div>
+
+    <footer>صنع بحب خصيصاً لصديقي محمد بمناسبة عهد الأبوة الجديد 🤍</footer>
+</div>
+
+<script>
+    // قاعدة بيانات الأسماء مع شرح يربط طاقة ومعاني الأسماء ببعضها
+    const girlsNames = [
+        { name: "ميرال", desc: "يعني الغزال الصغير. تم اختيار هذا الاسم بناءً على التقاطعات الصوتية اللطيفة بين اسميكما ليمنح المولودة طابعاً من الرقة والدبلوماسية." },
+        { name: "ليان", desc: "يعني الرغد والعيش الطيب واللين. تم توليده ليتناسب مع الحروف الهادئة والناعمة المشتركة في جينات الأسماء المدخلة." },
+        { name: "نورين", desc: "يعني الإشراق المبتدئ والضوء المكثف. تم تحليل طاقتكما اللغوية واختيار هذا الاسم ليرمز للابنة التي ستكون نوراً مضافاً لحياتكما." },
+        { name: "ديما", desc: "يعني المطر الخفيف الدائم في سكون. تم اختياره ليعبر عن الخير والهدوء المستدام الذي سيحل على منزلكم السعيد." },
+        { name: "تالا", desc: "يعني النخلة الصغيرة الفتية. يرمز هذا الاسم المولد إلى النماء، والخير، والبركة المتجددة التي ستكبر في كنف والديها." },
+        { name: "ريما", desc: "مستوحى من الريم وهو الغزال الناصع البياض. تم دمج النبرات الصوتية لإنتاج هذا الاسم الكلاسيكي العذب ليناسب فخامة العائلة." },
+        { name: "جود", desc: "يعني الكرم، والعطاء والفضل الإلهي. تم اختيار هذا الاسم كخيار برّاق وقصير يسهل نطقه ويتناغم بقوة مع اسم محمد." },
+        { name: "حور", desc: "يشير إلى الفتيات الصالحات الجميلات ذوات العيون الواسعة. تم اختياره كخيار نقي يعتمد على موازنة الحروف الساكنة والمتحركة لاسميكما." },
+        { name: "تولين", desc: "يعني هالة النور حول القمر. تم التقاط هذا الاسم المبتكر ليضفي لمسة عصرية ومضيئة تتناسق وتتناغم بشكل جميل مع أسماء الأبوين." },
+        { name: "وتين", desc: "شريان القلب الأساسي المغذي للحياة. اختير هذا الاسم ليعبر بدقة عن المكانة العميقة والغالية للمولودة الجديدة في قلب محمد وأمها." }
+    ];
+
+    // متغير لحفظ آخر اسم تم اختياره لمنع التكرار الفوري
+    let lastSelectedIndex = -1;
+
+    function generateBabyName() {
+        const father = document.getElementById('fatherName').value.trim();
+        const mother = document.getElementById('motherName').value.trim();
+
+        if (!father || !mother) {
+            alert("الرجاء إدخال اسم الأم ليتسنى لنا دمج الأسماء واقتراح الاسم!");
+            return;
+        }
+
+        // إظهار تأثير التحميل وإخفاء النتيجة السابقة
+        document.getElementById('resultSection').style.display = 'none';
+        document.getElementById('loadingSection').style.display = 'block';
+
+        setTimeout(() => {
+            let randomIndex;
+            
+            // تضمن عدم ظهور نفس الاسم الذي ظهر في المرة السابقة مباشرة عند الضغط المستمر
+            do {
+                randomIndex = Math.floor(Math.random() * girlsNames.length);
+            } while (randomIndex === lastSelectedIndex && girlsNames.length > 1);
+            
+            lastSelectedIndex = randomIndex;
+            const selectedBaby = girlsNames[randomIndex];
+
+            // تعبئة البيانات في الصفحة
+            document.getElementById('generatedName').innerText = selectedBaby.name;
+            document.getElementById('nameExplanation').innerHTML = `<strong>تحليل ومطابقة الأسماء لـ (${father} & ${mother}):</strong> ${selectedBaby.desc}`;
+
+            // إخفاء التحميل وإظهار النتيجة الجديدة
+            document.getElementById('loadingSection').style.display = 'none';
+            document.getElementById('resultSection').style.display = 'block';
+        }, 1200); // سرعة التحميل (ثانية وجزء بسيط)
+    }
+</script>
+
+</body>
+</html>
